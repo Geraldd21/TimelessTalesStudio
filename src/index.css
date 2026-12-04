@@ -1,0 +1,26 @@
+
+:root {
+  --primary-gold: #D4AF37;
+  --light-gold: #F5D76E;
+  --white: #FFFFFF;
+  --dark-color: #242424;
+  --background-color: #FFFDF5;
+  --transition: 0.3s ease;
+}
+
+/* Global styling */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: var(--background-color);
+  color: var(--dark-color);
+}
