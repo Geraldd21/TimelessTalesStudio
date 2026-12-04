@@ -1,6 +1,6 @@
 # TimelessTalesStudio
 
-**Student Name:** Gerald R. Patalagan
+Student Name: Gerald R. Patalagan
 
 ## 1. Project Description
 
@@ -10,41 +10,41 @@ The website allows potential clients to explore available services and packages 
 
 ## 2. Features
 
-- **Home Page** – Introduces TimelessTalesStudio and highlights its services.
-- **About Page** – Provides information about the studio and its background.
-- **Services Page** – Displays the photography and videography services offered.
-- **Portfolio Page** – Showcases sample wedding photographs and creative works.
-- **Packages Page** – Presents available photography and videography packages.
-- **Contact Page** – Allows visitors to send inquiries through a contact form.
-- **Form Validation** – Checks the required information entered by users before submitting an inquiry.
-- **Responsive Design** – Provides a user-friendly layout across different screen sizes.
-- **Business Information** – Displays the studio's operating hours and other relevant details.
+- Home Page – Introduces TimelessTalesStudio and highlights its services.
+- About Page– Provides information about the studio and its background.
+- Services Page– Displays the photography and videography services offered.
+- Portfolio Page– Showcases sample wedding photographs and creative works.
+- Packages Page– Presents available photography and videography packages.
+- Contact Page– Allows visitors to send inquiries through a contact form.
+- Form Validation– Checks the required information entered by users before submitting an inquiry.
+- Responsive Design– Provides a user-friendly layout across different screen sizes.
+- Business Information– Displays the studio's operating hours and other relevant details.
 
 ## 3. Tools and Technologies Used
 
-- **React.js** – Used to build the website's user interface and components.
-- **Vite** – Used as the development environment and build tool.
-- **JavaScript** – Handles website functionality and interactive features.
-- **HTML5** – Provides the structure of the website.
-- **CSS3** – Handles the website's styling, layout, and design.
-- **Visual Studio Code** – Used for writing and editing the source code.
-- **Node.js and npm** – Used to install dependencies and run the development server.
+- React.js– Used to build the website's user interface and components.
+- Vite– Used as the development environment and build tool.
+- JavaScript– Handles website functionality and interactive features.
+- HTML5– Provides the structure of the website.
+- CSS3– Handles the website's styling, layout, and design.
+- Visual Studio Code– Used for writing and editing the source code.
+- Node.js and npm– Used to install dependencies and run the development server.
 
 ## 4. How to Open and Run the Project
 
 Follow these steps to run the website locally:
 
-**Step 1: Open the Project**
+Step 1: Open the Project
 
 Open the TimelessTalesStudio project folder using Visual Studio Code.
 
-**Step 2: Open the Terminal**
+Step 2: Open the Terminal
 
 In Visual Studio Code, open the integrated terminal by selecting:
 
 Terminal → New Terminal
 
-**Step 3: Install Dependencies**
+Step 3: Install Dependencies
 
 Run the following command:
 
@@ -52,7 +52,7 @@ Run the following command:
 npm install
 ```
 
-**Step 4: Start the Development Server**
+Step 4: Start the Development Server
 
 Run:
 
@@ -60,7 +60,7 @@ Run:
 npm run dev
 ```
 
-**Step 5: Open the Website**
+Step 5: Open the Website
 
 After running the command, Vite will provide a local development URL, usually:
 
@@ -70,7 +70,7 @@ http://localhost:5173/
 
 Open the URL in your web browser to view the website.
 
-**Step 6: Stop the Development Server**
+Step 6: Stop the Development Server
 
 To stop the server, press:
 
